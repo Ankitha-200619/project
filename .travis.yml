@@ -10,6 +10,6 @@ script:
 notifications:
   email:
     recipients:
-      - your-ankithaaredla77@gmail.com
+      - your-email@example.com
     on_success: always
     on_failure: always
